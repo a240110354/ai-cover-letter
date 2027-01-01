@@ -32,6 +32,11 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
   const how = section("how-it-works");
   const limits = section("limitations");
   const close = section("closing");
+  // The raw inputs, generated text and sentence map come from the live
+  // engine. Follow them with the authored review and troubleshooting notes.
+  const review = worked?.steps?.filter(step =>
+    step.title === "Checking the mapping" || step.title === "Troubleshooting a run"
+  );
   const workedRun = generateLetter(WORKED_RESUME, WORKED_JOB);
   const primaryCta = content.ctas?.[0];
   const faq = content.faq ?? [];
@@ -73,8 +78,7 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
           <Section id={worked.id} title={worked.title} lead={worked.body ? renderInline(worked.body) : undefined} band>
             <div className="cl-ledger" data-shipsite-sample="">
               <div className="cl-ledger-head">
-                <span className="cl-sample-chip">{strings.sampleChip}</span>
-                <h3 className="cl-ledger-title">Maria Torres — payroll to claims processing</h3>
+                <h3 className="cl-ledger-title">{strings.sampleChip}: Maria Torres — payroll to claims processing</h3>
               </div>
               <details>
                 <summary>Show the exact inputs this run used</summary>
@@ -91,6 +95,7 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
               <SentenceMap sentences={workedRun.sentences} strings={strings} />
               <TryExampleButton resume={WORKED_RESUME} job={WORKED_JOB} label={strings.exampleTry} />
             </div>
+            <Points items={review ?? []} />
           </Section>
         ) : null}
 
@@ -118,7 +123,7 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
             title={close.title}
             line={close.body ? renderInline(close.body) : undefined}
             action={
-              <a className="ss-primary" href={primaryCta?.href ?? "/"}>
+              <a className="ss-primary" href="#tool">
                 {primaryCta?.label ?? "Write my cover letter"}
               </a>
             }

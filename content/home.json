@@ -19,7 +19,7 @@
     {
       "id": "answer",
       "title": "What this cover letter generator does",
-      "body": "AI Cover Letter drafts a complete, tailored cover letter from your resume and the job description, and tags every sentence with the work experience it came from. The draft is a free cover letter written on your own device, with no sign-up.",
+      "body": "AI Cover Letter drafts a complete, tailored cover letter from your resume and the job description, and tags every sentence with the work experience it came from. The draft is a free cover letter written on your own device, with no sign-up.\n\nIf you’re changing industries, use the letter to explain what carries over. For example, if a posting asks for someone who can turn recurring customer questions into useful documentation, lead with the help articles you wrote, even if they were for a different product or audience. Say who used the articles and what problem they addressed, if those details are in your resume. Keep the distinction between related experience and an exact match: writing internal guides shows you can explain a process clearly, but it doesn’t mean you’ve managed a public help center.",
       "items": [
         {
           "title": "Every sentence is checkable",
@@ -71,7 +71,7 @@
         },
         {
           "title": "Checking the mapping",
-          "body": "Every sentence carried a tag linking it to a resume fact. The \"40 minutes\" claim traced to the triage-queue point; the documentation paragraph traced to the 30+ articles. One sentence mentioned \"SQL reporting\" with no matching fact anywhere in the resume, so it was deleted before sending. That is the point of the mapping: a claim with no fact behind it is a claim you cannot defend."
+          "body": "Look at the payroll figure in Maria’s letter. The number 300 refers to employees, not invoices or claims. The two weeks describe how often she ran payroll, not how long it took her to process a batch. Check the unit and the time period as well as the number.\n\nNow compare her experience with the posting. Reviewing claims is part of the new job. Maria can explain why handling payroll records prepares her for that responsibility without suggesting she has already worked in insurance. Ask yourself which tasks you could describe from personal experience in an interview."
         },
         {
           "title": "The checked result and the send",
@@ -79,7 +79,7 @@
         },
         {
           "title": "Troubleshooting a run",
-          "body": "Three problems come up most often, and each has a quick fix. If the draft sounds generic, your resume points were probably thin: add the numbers and the specific tools, and generate again. If the letter repeats the same achievement in two paragraphs, delete the weaker paragraph — the mapping shows you which resume fact each one rests on. If a sentence states something you never did, delete it; never send a letter whose claims you would not repeat out loud in an interview. And if the run stalls partway, reload the page and paste again; on the free path nothing was uploaded, so the draft you lost was only ever in your own browser."
+          "body": "Three problems come up most often, and each has a quick fix. If the draft sounds generic, your resume points were probably thin: add the numbers and the specific tools, and generate again.\n\nIf the letter repeats the same achievement in two paragraphs, delete the weaker paragraph — the mapping shows you which resume fact each one rests on. If a sentence states something you never did, delete it; never send a letter whose claims you would not repeat out loud in an interview.\n\nAnd if the run stalls partway, reload the page and paste again; on the free path nothing was uploaded, so the draft you lost was only ever in your own browser."
         }
       ]
     },
@@ -98,7 +98,7 @@
         },
         {
           "title": "Every line is mapped to a fact",
-          "body": "AI Cover Letter tags each sentence with the resume point it came from. Read the mapping against your work experience before you trust the letter: a sentence with no tag is a claim the model added on its own, so rewrite it or delete it. The tag also settles factual doubts: if you cannot remember whether the number was 40 or 45 minutes, the tag points back to the exact line of your resume, and the letter stays truthful. This is also how you spot the strongest paragraph — the one resting on your most relevant result — and move it earlier if the posting rewards it."
+          "body": "AI Cover Letter tags each sentence with the resume point it came from. Read the mapping against your work experience before you trust the letter: a sentence with no tag is a claim the model added on its own, so rewrite it or delete it.\n\nThe tag also settles factual doubts: if you cannot remember whether the number was 40 or 45 minutes, the tag points back to the exact line of your resume, and the letter stays truthful. This is also how you spot the strongest paragraph — the one resting on your most relevant result — and move it earlier if the posting rewards it."
         },
         {
           "title": "Edit, then download the PDF",
@@ -106,7 +106,7 @@
         },
         {
           "title": "What to paste, and what to skip",
-          "body": "Paste the resume points that match the posting first: your most relevant roles, the results with numbers, the skills the posting names in its requirements. The draft draws its material from what you give it, so a paragraph of duties with no outcomes produces a letter with no outcomes either. Skip boilerplate about being a team player unless the posting asks for it. Paste the whole job description, though — the responsibilities, the requirements and even the company blurb, because the tool matches the posting's own wording when it frames your experience. Do not paste the posting's salary range or the application instructions; those belong in the application, not the letter. If your resume exists only as a designed file, copy its text out first: the generator reads plain text."
+          "body": "Paste the resume points that match the posting first: your most relevant roles, the results with numbers, the skills the posting names in its requirements. The draft draws its material from what you give it, so a paragraph of duties with no outcomes produces a letter with no outcomes either. Skip boilerplate about being a team player unless the posting asks for it.\n\nPaste the whole job description, though — the responsibilities, the requirements and even the company blurb, because the tool matches the posting's own wording when it frames your experience.\n\nDo not paste the posting's salary range or the application instructions; those belong in the application, not the letter. If your resume exists only as a designed file, copy its text out first: the generator reads plain text."
         }
       ]
     },
@@ -164,7 +164,7 @@
     {
       "id": "closing",
       "title": "Ready when your posting is",
-      "body": "The generator above is live on this page — paste your resume points and the job description, and [AI Cover Letter](/) hands back a mapped, editable draft you can download as a PDF."
+      "body": "Have the posting handy? Start with the resume point that best matches the role."
     }
   ],
   "faq": [
