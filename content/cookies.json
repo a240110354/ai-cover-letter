@@ -1,38 +1,25 @@
 {
-  "title": "Cookies – AI Cover Letter",
-  "description": "AI Cover Letter uses only the cookies sign-in and checkout need. No advertising or tracking cookies, no consent wall.",
-  "h1": "Cookies on this site",
-  "heroText": "Only the cookies sign-in and checkout need are set on this site. There are no advertising or tracking cookies, so there is no consent banner to click through.",
+  "title": "Cookie Policy — AI Cover Letter",
+  "description": "Cookie Policy for AI Cover Letter: data practices, commitments, and how to reach the operator.",
+  "h1": "Cookie Policy",
+  "heroText": "This page states the cookie policy for AI Cover Letter. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "cookie-categories",
-      "title": "Which cookies, and why",
-      "body": "Two functional categories, nothing else.",
-      "items": [
-        {
-          "title": "Sign-in cookies",
-          "body": "Set when you sign in, so the site knows it is you and can show your saved letters. They end when you sign out or close the session."
-        },
-        {
-          "title": "Checkout cookies",
-          "body": "Set by the hosted payment provider during a purchase, so payment completes securely. The provider's own policy governs them."
-        }
-      ]
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "withdrawing-consent",
-      "title": "Withdrawing consent",
-      "body": "Because nothing here tracks you across sites, there is nothing to opt out of. If you want every cookie gone, clear this site's cookies in your browser settings; sign-in sessions and saved-letter access then reset. Data handling around those sessions is in the [privacy policy](/privacy/), and what the site does with your letters is in the [terms](/terms/)."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Cookies – AI Cover Letter",
-    "publisher": {
-      "@type": "Organization",
-      "name": "AI Cover Letter"
-    }
+    "@type": "WebPage",
+    "name": "Cookie Policy",
+    "dateModified": "2027-01-01"
   }
 }

@@ -20,6 +20,7 @@ binding = "CF_VERSION_METADATA"
 
 [vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-76b4477e-30e-ai-cover-letter.shipsite-preview.dev"
+SHIPSITE_PROJECT_ID = "prj_76b4477e-30e"
 SHIPSITE_ENVIRONMENT = "production"
 
 [env.preview]
@@ -40,6 +41,7 @@ binding = "CF_VERSION_METADATA"
 
 [env.preview.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-76b4477e-30e-ai-cover-letter.shipsite-preview.dev"
+SHIPSITE_PROJECT_ID = "prj_76b4477e-30e"
 SHIPSITE_ENVIRONMENT = "preview"
 
 [env.production]
@@ -60,4 +62,5 @@ binding = "CF_VERSION_METADATA"
 
 [env.production.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-76b4477e-30e-ai-cover-letter.shipsite-preview.dev"
+SHIPSITE_PROJECT_ID = "prj_76b4477e-30e"
 SHIPSITE_ENVIRONMENT = "production"

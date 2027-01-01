@@ -56,6 +56,11 @@
       "id": "rights",
       "title": "Your rights and how to use them",
       "body": "You may ask what we hold about you, have it corrected, or have it deleted. Write through the [contact form](/contact/) with the email address on the account, and we will respond within a few business days. Legal basis for everything above is contract performance: we process it to do the job you asked for. Questions first? The [terms](/terms/) explain the service this policy covers."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Files processed in the cloud are used for that job only and deleted as soon as it finishes. Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
     }
   ],
   "schema": {

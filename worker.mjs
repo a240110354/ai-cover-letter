@@ -196,12 +196,46 @@ async function retainedStyle(request, response, env, ctx) {
   return response;
 }
 
+import * as shipsiteAuthKit from "./lib/shipsite-auth.mjs";
+import * as shipsiteRelayKit from "./lib/shipsite-relay.mjs";
+import { handleSiteRoutes } from "./backend/site-routes.mjs";
+
+// Platform kit mounts: Google sign-in (serves /api/auth/* itself once the
+// bridge secrets bind), the platform relay, then the site's own API routes.
+const handleShipsiteAuth = shipsiteAuthKit.handleShipsiteAuth;
+const handleShipsiteRelay = shipsiteRelayKit.handleShipsiteRelay ?? shipsiteRelayKit.default;
+
+// Routes declared in the plan's backend contract, implemented in
+// backend/site-routes.mjs (sign-in and relay kit mounts answer first when
+// their secrets are bound).
+const SITE_API_ROUTES = new Set([
+  "/api/auth/config",
+  "/api/auth/google/start",
+  "/api/auth/google/callback",
+  "/api/auth/me",
+  "/api/auth/logout",
+  "/api/pay/status",
+  "/api/pay/plan",
+  "/api/pay/checkout",
+  "/api/pay/return",
+  "/api/pay/portal",
+  "/api/pay/webhook",
+  "/api/_site/contact",
+  "/api/generate/cloud",
+]);
+
 export default {
   async fetch(request, env, ctx) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
+    const authResponse = await handleShipsiteAuth(request, env);
+    if (authResponse) return authResponse;
+    const relayResponse = await handleShipsiteRelay(request, env, ctx);
+    if (relayResponse) return relayResponse;
+    const siteResponse = await handleSiteRoutes(request, env, ctx);
+    if (siteResponse) return siteResponse;
     const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
