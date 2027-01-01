@@ -1,0 +1,52 @@
+{
+  "title": "Contact AI Cover Letter",
+  "description": "Write to AI Cover Letter about a result that looks wrong, a missing feature, a billing question or a privacy request. Every message reaches the site's owner.",
+  "h1": "Contact AI Cover Letter",
+  "heroText": "This site is run independently by its owner, and every message through the form below reaches them. Tell us what you need and what you have already tried, and you will hear back within a few business days.",
+  "ctas": [
+    {
+      "label": "Send a message",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "One message per topic, with the details below, so it can be acted on right away.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Include the resume facts and job description you pasted, the sentence or mapping you question, and what you expected instead. [Try the free generator](/) again after a fix."
+        },
+        {
+          "title": "A missing feature or a request",
+          "body": "Describe the job you were trying to get done. Requests shape what gets built next."
+        },
+        {
+          "title": "A paid plan or billing question",
+          "body": "Include the email address you paid with, the plan (Pro monthly, Pro yearly, or 10 Cloud Letters) and roughly when you checked out. Plan details: [pricing](/pricing/)."
+        },
+        {
+          "title": "A privacy or deletion request",
+          "body": "Say what you want deleted and the email address on the account. See [privacy](/privacy/) for what is stored first."
+        }
+      ]
+    },
+    {
+      "id": "not-handled",
+      "title": "What we cannot help with",
+      "body": "We cannot write your letter for you by email, review resumes, advise on individual job applications or visa matters, or intervene with an employer. For those, use the [free generator](/) and judge the draft yourself."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Contact AI Cover Letter",
+    "publisher": {
+      "@type": "Organization",
+      "name": "AI Cover Letter"
+    }
+  }
+}

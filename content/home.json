@@ -1,0 +1,301 @@
+{
+  "title": "AI Cover Letter | Free AI Cover Letter Generator",
+  "description": "Paste your resume and the job ad to get a complete, editable cover letter. Free to start, check every line, download before you apply.",
+  "h1": "AI Cover Letter Generator",
+  "heroText": "Paste your resume points and the job description. AI Cover Letter writes a complete, editable draft on your own device, free and without sign-up, and tags every sentence with the resume fact it came from.",
+  "ctas": [
+    {
+      "label": "Write my cover letter",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See what the paid plans add",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "answer",
+      "title": "What this cover letter generator does",
+      "body": "AI Cover Letter drafts a complete, tailored cover letter from your resume and the job description, and tags every sentence with the work experience it came from. The draft is a free cover letter written on your own device, with no sign-up.",
+      "items": [
+        {
+          "title": "Every sentence is checkable",
+          "body": "The letter maps each line back to a fact from your resume, so nothing claims experience you do not have and the hiring manager reads only what you can defend in an interview."
+        },
+        {
+          "title": "Written for one job posting",
+          "body": "Paste the job description and the draft speaks to that posting: its requirements, its wording, its priorities. Not a generic letter you rework line by line before every send."
+        },
+        {
+          "title": "Standard cover letter format",
+          "body": "The draft follows the format recruiters expect: your contact details, the date, a greeting, three to four focused paragraphs, and a close that asks for the interview."
+        },
+        {
+          "title": "Cover letter examples show shape, not content",
+          "body": "Reading cover letter examples teaches you the shape of a good letter. This generator fills that shape with your own resume, so every claim traces back to something you actually did."
+        },
+        {
+          "title": "Free where competitors charge",
+          "body": "Rezi's free tier leaves out its cover letter builder, and Kickresume puts its AI writing in a paid plan ([Rezi pricing](https://www.rezi.ai/pricing), [Kickresume pricing](https://www.kickresume.com/en/pricing/), both as of 28 May 2026). The full draft on your device here costs nothing."
+        },
+        {
+          "title": "Made for English postings",
+          "body": "AI Cover Letter writes complete English letters. If the posting is in another language, you would need to translate the result yourself before sending it."
+        }
+      ]
+    },
+    {
+      "id": "tool",
+      "title": "The generator",
+      "body": "The tool sits here on the page. Paste your resume points and the job description, generate the draft on your own device, edit any line, and download the PDF when it reads right. Nothing leaves your browser on the free path."
+    },
+    {
+      "id": "worked-example",
+      "title": "A worked example, start to finish",
+      "body": "Here is a real run through AI Cover Letter, with the input, the output and the checking step shown in full, so you know what to expect before you paste anything.",
+      "steps": [
+        {
+          "title": "The resume facts we pasted",
+          "body": "Maria Torres, support engineer, pasted three points from her resume: four years as a customer support engineer at a logistics SaaS company; rebuilt the triage queue and cut first-reply time from 6 hours to 40 minutes; wrote 30+ internal help articles and mentored 5 new agents. That is all the tool needs — plain text, no file, no account."
+        },
+        {
+          "title": "The job description we pasted",
+          "body": "The posting was a Support Engineer role at a fintech scale-up. The parts that mattered: own the support queue end to end, write documentation customers and agents actually use, partner with product on recurring issues, 3+ years of support experience required."
+        },
+        {
+          "title": "The generated draft",
+          "body": "The letter opened: \"In my four years as a customer support engineer at a logistics SaaS company, I rebuilt the triage queue that routed every inbound ticket, cutting first-reply time from 6 hours to 40 minutes.\" It continued with a paragraph on documentation drawn from the help-article point, and closed by asking for an interview. About 250 words in the standard cover letter format."
+        },
+        {
+          "title": "Checking the mapping",
+          "body": "Every sentence carried a tag linking it to a resume fact. The \"40 minutes\" claim traced to the triage-queue point; the documentation paragraph traced to the 30+ articles. One sentence mentioned \"SQL reporting\" with no matching fact anywhere in the resume, so it was deleted before sending. That is the point of the mapping: a claim with no fact behind it is a claim you cannot defend."
+        },
+        {
+          "title": "The checked result and the send",
+          "body": "The finished letter kept every fact true to the resume, named the right role, and matched the posting's own language about documentation and cross-team work. Maria replaced \"Hiring Manager\" with the name given in the job posting, made two small wording edits, and used download PDF to attach it to the application. The whole run took under ten minutes, most of it the first-time model load. You can [run your own resume and posting through the tool on this page](/) the same way."
+        },
+        {
+          "title": "Troubleshooting a run",
+          "body": "Three problems come up most often, and each has a quick fix. If the draft sounds generic, your resume points were probably thin: add the numbers and the specific tools, and generate again. If the letter repeats the same achievement in two paragraphs, delete the weaker paragraph — the mapping shows you which resume fact each one rests on. If a sentence states something you never did, delete it; never send a letter whose claims you would not repeat out loud in an interview. And if the run stalls partway, reload the page and paste again; on the free path nothing was uploaded, so the draft you lost was only ever in your own browser."
+        }
+      ]
+    },
+    {
+      "id": "how-it-works",
+      "title": "How it works",
+      "body": "Four steps take you from two blocks of text to a letter you can attach to an application. The whole free path happens on your machine.",
+      "steps": [
+        {
+          "title": "Paste your resume and the job description",
+          "body": "Copy the text of your resume and the full job posting into the tool. Plain text is enough; no file upload and no account are needed. Give it the real posting, not a summary: the draft picks up the posting's requirements and wording, which is what makes a tailored cover letter rather than a generic one. More detail in your resume points means more true facts for the letter to draw on."
+        },
+        {
+          "title": "The draft is written on your device",
+          "body": "On the free path, a language model loads in your browser and writes the letter there. Your resume and the job description never leave your machine, and there is no daily counter to watch. The trade is that the first run takes a few minutes while the model loads. Cloud generation, sold on the paid plans, runs a stronger model on the site's server instead and returns a faster, sharper draft — Pro includes 60 generations a month."
+        },
+        {
+          "title": "Every line is mapped to a fact",
+          "body": "AI Cover Letter tags each sentence with the resume point it came from. Read the mapping against your work experience before you trust the letter: a sentence with no tag is a claim the model added on its own, so rewrite it or delete it. The tag also settles factual doubts: if you cannot remember whether the number was 40 or 45 minutes, the tag points back to the exact line of your resume, and the letter stays truthful. This is also how you spot the strongest paragraph — the one resting on your most relevant result — and move it earlier if the posting rewards it."
+        },
+        {
+          "title": "Edit, then download the PDF",
+          "body": "The letter stays editable in the page. Fix the greeting, tighten any paragraph, swap in the hiring manager's name if the posting names one. When it reads like you, download the PDF and attach it to your application. Nothing about the free path is watermarked or cut short; the full letter is yours."
+        },
+        {
+          "title": "What to paste, and what to skip",
+          "body": "Paste the resume points that match the posting first: your most relevant roles, the results with numbers, the skills the posting names in its requirements. The draft draws its material from what you give it, so a paragraph of duties with no outcomes produces a letter with no outcomes either. Skip boilerplate about being a team player unless the posting asks for it. Paste the whole job description, though — the responsibilities, the requirements and even the company blurb, because the tool matches the posting's own wording when it frames your experience. Do not paste the posting's salary range or the application instructions; those belong in the application, not the letter. If your resume exists only as a designed file, copy its text out first: the generator reads plain text."
+        }
+      ]
+    },
+    {
+      "id": "limitations",
+      "title": "What the free path cannot do",
+      "body": "The free draft is genuinely free because it is written by a smaller model that runs inside your browser. That choice has limits worth knowing before you rely on it.",
+      "items": [
+        {
+          "title": "A recent desktop browser is needed",
+          "body": "The on-device model needs a recent desktop browser such as Chrome or Edge and several minutes to load the first time. Phones and older laptops may not manage it. A paid cloud generation does not have this limit, because the stronger model runs on the site's server rather than on your hardware."
+        },
+        {
+          "title": "Smaller model, plainer prose",
+          "body": "The free model writes competent, plain letters. For sharper phrasing, buy a cloud generation on the paid plans, which runs a stronger model, or edit the free draft yourself line by line."
+        },
+        {
+          "title": "English only",
+          "body": "AI Cover Letter produces English letters only. A posting in another language needs your own translation of the result."
+        },
+        {
+          "title": "It does not write your resume",
+          "body": "The tool works from an existing resume and does not build one. If yours is thin, fix the resume first; the letter can only be as specific as the facts you paste."
+        },
+        {
+          "title": "It cannot see the company's website",
+          "body": "The letter knows only the job description you paste. Anything else about the company — its product, its news, its culture — has to come from you if you want it in the letter."
+        },
+        {
+          "title": "Numbers come from your resume, nowhere else",
+          "body": "The draft invents no figures, titles or employers. If your resume is vague, the letter will be vague too — check the mapping and add the specifics where they belong."
+        },
+        {
+          "title": "If a draft misreads your input",
+          "body": "Tell us what went wrong: [write through the contact page](/contact/) with the resume points and job description you used and the sentence that came out wrong."
+        },
+        {
+          "title": "Your input stays yours",
+          "body": "The free path uploads nothing. The [privacy policy](/privacy/) explains exactly what a paid cloud generation sends to the server and how it is handled."
+        },
+        {
+          "title": "Drafts vary run to run",
+          "body": "Two runs on the same input will not produce the same letter, because the model chooses its wording fresh each time. If a run gives you a weak opening, generate again rather than settling — or rewrite the opening yourself and keep the rest. The wording changes between runs; the facts do not, because the mapping still ties every sentence to your resume, so a rewrite never drifts into invention. If several runs in a row feel weak, the input is usually the cause, and one more concrete number in your resume points fixes more than any retry."
+        },
+        {
+          "title": "The free draft is not stored for you",
+          "body": "The letter lives in your browser tab. Once you close the page it is gone, so download the PDF or copy the text before you leave. Keeping letters organised by posting across devices is part of the paid plans."
+        },
+        {
+          "title": "It reads plain text, not design",
+          "body": "The generator does not open your resume file or judge its layout. It only needs the facts, which is why pasted text works as well as anything. Formatting the letter — fonts, spacing, headers — stays in the standard cover letter format the draft already follows. It also means the letter cannot inherit errors from a designed file: the facts arrive exactly as you pasted them, so a quick read of your pasted points before generating is the cheapest quality check there is."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "title": "Ready when your posting is",
+      "body": "The generator above is live on this page — paste your resume points and the job description, and [AI Cover Letter](/) hands back a mapped, editable draft you can download as a PDF."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is the cover letter really free?",
+      "answer": "Yes. The free draft is written on your own device, so it costs the site nothing to run and costs you nothing to use. There is no sign-up, no daily count and no watermark on the result. Only cloud generation, which runs on the site's server, is sold: Pro is $9 a month for 60 generations, or $90 a year. The free path is not a trial that cuts you off after a few letters."
+    },
+    {
+      "question": "Does the tool upload my resume?",
+      "answer": "Not on the free path. The letter is written inside your browser, and your resume and the job description never leave your machine. Only when you buy a cloud generation does the input travel to the site's server, where a stronger model writes the draft. If keeping your resume on your own device matters to you, the free path exists precisely for that, and the letter it produces is still complete and editable."
+    },
+    {
+      "question": "What do the paid plans add?",
+      "answer": "Cloud generations: a stronger model running on the site's server, which drafts faster and with sharper phrasing than the on-device model. Pro costs $9 a month or $90 a year and includes 60 generations a month. If you would rather not subscribe, 10 Cloud Letters costs $7 once and those generations never expire. Checkout on the pricing page is the only moment an account is involved."
+    },
+    {
+      "question": "How long does the first free letter take?",
+      "answer": "The first run loads the model onto your device, which takes a few minutes on a recent desktop browser such as Chrome or Edge. After that, later drafts start faster. The wait is the price of your resume never leaving your machine; if a few minutes is too long, a cloud generation on the paid plans returns the draft in seconds."
+    },
+    {
+      "question": "What should I check before sending the letter?",
+      "answer": "Read the mapping first: every sentence should trace to a fact in your resume, and one with no match is a claim you cannot defend. Fix the greeting so it names the hiring manager if the posting says who that is, check the dates and figures, and make the close ask plainly for an interview. Then download the PDF and attach it to the application."
+    },
+    {
+      "question": "Can I use the letter for any application?",
+      "answer": "Yes. Letters you generate are yours to edit, download and send. The tool writes for one job description at a time, so tailor a fresh letter per posting rather than reusing an old one; each letter should speak to that specific job. The [Terms of Service](/terms/) spell out what you may do with the output — in short, anything you like with your own application."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://site.example/#software",
+        "name": "AI Cover Letter",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "description": "Free cover letter generator: paste your resume and a job description to get a complete, editable, downloadable letter, with every sentence mapped to the resume fact it came from.",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free",
+            "price": "0",
+            "priceCurrency": "USD",
+            "description": "Complete editable letter generated on the visitor's own device, no sign-up."
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro",
+            "price": "9",
+            "priceCurrency": "USD",
+            "description": "60 cloud generations a month. $90 a year also available.",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "9",
+              "priceCurrency": "USD",
+              "billingDuration": 1,
+              "billingIncrement": 1,
+              "unitCode": "MON"
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "10 Cloud Letters",
+            "price": "7",
+            "priceCurrency": "USD",
+            "description": "10 cloud generations, one-time purchase, never expire."
+          }
+        ],
+        "publisher": {
+          "@id": "https://site.example/#org"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://site.example/#org",
+        "name": "AI Cover Letter"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is the cover letter really free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The free draft is written on your own device, so it costs the site nothing to run and costs you nothing to use. There is no sign-up, no daily count and no watermark on the result. Only cloud generation, which runs on the site's server, is sold: Pro is $9 a month for 60 generations, or $90 a year."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the tool upload my resume?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not on the free path. The letter is written inside your browser, and your resume and the job description never leave your machine. Only when you buy a cloud generation does the input travel to the site's server, where a stronger model writes the draft."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What do the paid plans add?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cloud generations: a stronger model running on the site's server, which drafts faster and with sharper phrasing than the on-device model. Pro costs $9 a month or $90 a year and includes 60 generations a month. 10 Cloud Letters costs $7 once and those generations never expire."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does the first free letter take?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The first run loads the model onto your device, which takes a few minutes on a recent desktop browser such as Chrome or Edge. After that, later drafts start faster."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What should I check before sending the letter?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Read the mapping first: every sentence should trace to a fact in your resume. Fix the greeting, check dates and figures, make the close ask for an interview, then download the PDF."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use the letter for any application?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Letters you generate are yours to edit, download and send. The tool writes for one job description at a time, so tailor a fresh letter per posting."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

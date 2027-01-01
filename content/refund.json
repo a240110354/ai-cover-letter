@@ -1,0 +1,33 @@
+{
+  "title": "Refund Policy – AI Cover Letter",
+  "description": "14-day money-back guarantee on Pro monthly and yearly, how to request a refund, and what happens with one-time letter packs.",
+  "h1": "Refund policy",
+  "heroText": "Pro monthly and Pro yearly carry a 14-day money-back guarantee from the day of purchase. One-time packs are refunded if the letters cannot be used as described.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "eligibility",
+      "title": "Who can get a refund",
+      "body": "Ask within 14 days of the charge. Subscriptions: any reason counts — the guarantee is unconditional in that window. Packs: refundable within 14 days if the letters fail to generate or the pack does not work as described; a pack you have used without a fault is not refundable, because its letters never expire."
+    },
+    {
+      "id": "process",
+      "title": "How to ask",
+      "body": "Write through the [contact form](/contact/) with the email address you paid with, the plan or pack, the date of the charge and, for a pack fault, a short description of what went wrong. We confirm and start the refund with the payment provider from there."
+    },
+    {
+      "id": "timing",
+      "title": "When the money comes back",
+      "body": "Refunds go back to the original payment method. The provider usually posts them within a few business days; card statements can take up to 10. After 14 days a subscription can still be cancelled for the future — see [pricing](/pricing/) and the billing FAQ — but the past period is not refunded."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Refund Policy – AI Cover Letter",
+    "publisher": {
+      "@type": "Organization",
+      "name": "AI Cover Letter"
+    }
+  }
+}

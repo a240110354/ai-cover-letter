@@ -1,0 +1,38 @@
+{
+  "title": "Terms of Service – AI Cover Letter",
+  "description": "The rules for using AI Cover Letter: what the service does, what it does not promise, liability limits, cancellation and our independence from the brands it names.",
+  "h1": "Terms of service",
+  "heroText": "These terms cover the free on-device generator and the paid cloud plans. By using the site you agree to them; if you pay for a plan, the billing and refund specifics live on [pricing](/pricing/) and the [refund policy](/refund/).",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "acceptable-use",
+      "title": "Acceptable use",
+      "body": "Use the site for your own job applications. Don't resell or redistribute the output as a service, don't submit input you have no right to use, and don't try to disrupt or overload the service. We may suspend accounts that break these rules."
+    },
+    {
+      "id": "warranty-and-liability",
+      "title": "No warranty, limited liability",
+      "body": "The service produces drafts. It does not promise you an interview, a job or an error-free letter: read and edit every draft before you send it. The site is provided as is, and to the extent the law allows, the owner is not liable for indirect or consequential loss. Nothing here limits liability that cannot be limited by law."
+    },
+    {
+      "id": "termination",
+      "title": "Ending your account",
+      "body": "You can stop using the site and cancel a paid plan anytime; cancellation keeps your plan until the end of the paid period. We may terminate access for a terms breach, and on termination your saved data is handled per the [privacy policy](/privacy/). Refund eligibility is on the [refund page](/refund/)."
+    },
+    {
+      "id": "independence",
+      "title": "Independence",
+      "body": "AI Cover Letter is an independent site run by its owner. It is not affiliated with, endorsed by, or sponsored by any employer, job board or competitor it may mention, and names of other products appear only to describe them."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Terms of Service – AI Cover Letter",
+    "publisher": {
+      "@type": "Organization",
+      "name": "AI Cover Letter"
+    }
+  }
+}

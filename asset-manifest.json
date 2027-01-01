@@ -1,0 +1,13 @@
+{
+  "available": [
+    "/images/entities/where-it-runs.svg",
+    "/images/entities/wait-per-letter.svg",
+    "/images/entities/cloud-letters.svg",
+    "/images/entities/letters-saved-per-job-posting.svg",
+    "/images/entities/suits.svg",
+    "/images/entities/resume-facts-and-job-description-you-paste.svg",
+    "/images/entities/account-email.svg",
+    "/images/entities/payment-details.svg"
+  ],
+  "missing": []
+}

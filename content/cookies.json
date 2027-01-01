@@ -1,0 +1,38 @@
+{
+  "title": "Cookies – AI Cover Letter",
+  "description": "AI Cover Letter uses only the cookies sign-in and checkout need. No advertising or tracking cookies, no consent wall.",
+  "h1": "Cookies on this site",
+  "heroText": "Only the cookies sign-in and checkout need are set on this site. There are no advertising or tracking cookies, so there is no consent banner to click through.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "cookie-categories",
+      "title": "Which cookies, and why",
+      "body": "Two functional categories, nothing else.",
+      "items": [
+        {
+          "title": "Sign-in cookies",
+          "body": "Set when you sign in, so the site knows it is you and can show your saved letters. They end when you sign out or close the session."
+        },
+        {
+          "title": "Checkout cookies",
+          "body": "Set by the hosted payment provider during a purchase, so payment completes securely. The provider's own policy governs them."
+        }
+      ]
+    },
+    {
+      "id": "withdrawing-consent",
+      "title": "Withdrawing consent",
+      "body": "Because nothing here tracks you across sites, there is nothing to opt out of. If you want every cookie gone, clear this site's cookies in your browser settings; sign-in sessions and saved-letter access then reset. Data handling around those sessions is in the [privacy policy](/privacy/), and what the site does with your letters is in the [terms](/terms/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Cookies – AI Cover Letter",
+    "publisher": {
+      "@type": "Organization",
+      "name": "AI Cover Letter"
+    }
+  }
+}

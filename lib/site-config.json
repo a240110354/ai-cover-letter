@@ -1,0 +1,896 @@
+{
+  "title": "AI Cover Letter | Free AI Cover Letter Generator",
+  "description": "Paste your resume and the job ad to get a complete, editable cover letter. Free to start, check every line, download before you apply.",
+  "brandName": "AI Cover Letter",
+  "domain": "ai-cover-letter.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "AI Cover Letter | Free AI Cover Letter Generator",
+    "description": "Paste your resume and the job ad to get a complete, editable cover letter. Free to start, check every line, download before you apply.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Generator",
+    "role": "tool",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "028e2723809426803dd097dd4d0bcdf32133a4d07280ac000bfaaaf630a6ff3e",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:7d45d976f065d3c5c186e5e6e01009dd6080e749eec7652a340a114d3d945253",
+    "verdict": "not_applicable",
+    "lastModified": "2027-01-01"
+  },
+  {
+    "path": "/pricing/",
+    "contentKey": "pricing",
+    "title": "AI Cover Letter Pricing – Plans & Free Tier",
+    "description": "Plans for AI Cover Letter: a free on-device generator, Pro cloud letters from $9 a month, or 10 cloud letters for $7 once. Compare plans and pick yours.",
+    "index": true,
+    "canonical": "/pricing/",
+    "navLabel": "Pricing",
+    "role": "pricing",
+    "routeArchetype": "pricing",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/pricing/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "e3eab3df83ca0936f76928bdbb1058e3c5373378d6a02c3be5969f9d5f5e610a",
+    "requiredStates": [
+      "plans_ready",
+      "checkout_unavailable_or_removed"
+    ],
+    "requiredActions": [
+      "inspect_plan_limits",
+      "select_plan_or_contact"
+    ],
+    "copyContractRef": "copy:14a9e4fe123be84fa9fe55f19438ccc72a209189dcf594dfc86bdb972a931367",
+    "verdict": "not_applicable",
+    "lastModified": "2027-01-01"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Contact AI Cover Letter",
+    "description": "Write to AI Cover Letter about a result that looks wrong, a missing feature, a billing question or a privacy request. Every message reaches the site's owner.",
+    "index": true,
+    "canonical": "/contact/",
+    "navLabel": "Contact",
+    "role": "contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "65ba0c660aa37504bdc4d58691ef4b12d9a09e99a2ab1a6572244658d1b729b0",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:6368cb2c5f0fe14e5920ec65a605ff61df66d96eef39e2294220c63f995dad42",
+    "verdict": "not_applicable",
+    "lastModified": "2027-01-01"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Privacy Policy – AI Cover Letter",
+    "description": "What AI Cover Letter collects, where your resume and job description go on each path, how long anything is kept, and how to have it deleted.",
+    "index": true,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:600cee1f6b96a22866677a2e44bce612f84571ab84117eb06bae4ffe81b30646",
+    "verdict": "not_applicable",
+    "lastModified": "2027-01-01"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Terms of Service – AI Cover Letter",
+    "description": "The rules for using AI Cover Letter: what the service does, what it does not promise, liability limits, cancellation and our independence from the brands it names.",
+    "index": true,
+    "canonical": "/terms/",
+    "navLabel": "Terms",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:12a8fc22d1ee0e2c3ce821664d4d1273e10085bdf7d91ac10310eee013785553",
+    "verdict": "not_applicable",
+    "lastModified": "2027-01-01"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Cookies – AI Cover Letter",
+    "description": "AI Cover Letter uses only the cookies sign-in and checkout need. No advertising or tracking cookies, no consent wall.",
+    "index": true,
+    "canonical": "/cookies/",
+    "navLabel": "Cookies – AI Cover Letter",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:85b631b0afc2bf024fc27a2fe548b65a3ef0bfd453f4c7621a526500452d51a5",
+    "verdict": "not_applicable",
+    "lastModified": "2027-01-01"
+  },
+  {
+    "path": "/refund/",
+    "contentKey": "refund",
+    "title": "Refund Policy – AI Cover Letter",
+    "description": "14-day money-back guarantee on Pro monthly and yearly, how to request a refund, and what happens with one-time letter packs.",
+    "index": true,
+    "canonical": "/refund/",
+    "navLabel": "Refund Policy – AI Cover Letter",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:5fd34e32ee507b820a5ad69e973f4472bc5cec4917aeb0ad2ee1d189fa73a121",
+    "verdict": "not_applicable",
+    "lastModified": "2027-01-01"
+  }
+],
+  "nav": [
+  {
+    "label": "Generator",
+    "href": "/"
+  },
+  {
+    "label": "Pricing",
+    "href": "/pricing/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#f1f3ea",
+  "surface": "#fbfcf9",
+  "text": "#20261e",
+  "accent": "#8f6400",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "",
+  "navigationModel": "",
+  "heroComposition": "",
+  "radiusFamily": "",
+  "buttonGeometry": "",
+  "surfaceTreatment": "",
+  "backgroundTexture": "",
+  "dataDisplay": "",
+  "iconLanguage": "",
+  "sectionSequence": [
+    "tool",
+    "answer",
+    "worked-example",
+    "how-it-works",
+    "limitations",
+    "closing"
+  ],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [
+    "",
+    "",
+    ""
+  ],
+  "typeScale": 1.35,
+  "headingWeight": 600,
+  "headingCase": "none",
+  "contentMeasure": 80,
+  "maxWidth": 1200,
+  "colors": {
+    "background": "#f1f3ea",
+    "surface": "#fbfcf9",
+    "text": "#20261e",
+    "accent": "#8f6400",
+    "secondary": "#33502e",
+    "gradient": {
+      "angle": 195,
+      "from": "#e5e2ce",
+      "to": "#d4c8a4"
+    },
+    "font": "'Public Sans',system-ui,sans-serif",
+    "headingFont": "'Source Serif 4',Georgia,serif"
+  },
+  "variantDefaults": {
+    "hero": "",
+    "tool": "",
+    "faq": "",
+    "table": "",
+    "notReadyPrimary": "",
+    "primaryButton": "",
+    "secondaryButton": "",
+    "textInput": "",
+    "select": "",
+    "slider": "",
+    "uploadArea": "",
+    "checkbox": ""
+  },
+  "aestheticDirection": "",
+  "customDialect": {
+    "space": {
+      "related": 1,
+      "group": 1.1,
+      "section": 1.15
+    },
+    "headingTracking": "-0.01em",
+    "displayFloorBoost": 1.1,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.9,
+      "distance": 1,
+      "ease": "cubic-bezier(0.3,0,0.2,1)"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "Every line traces back to your resume.",
+    "lede": "Paste your resume and the job ad to get a complete, editable cover letter on your own device, free."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav",
+        "label": "site header"
+      },
+      {
+        "type": "tool",
+        "variant": "hero-tool: one compact h1 line reading as the tool's title s",
+        "source": "tool",
+        "span": 12,
+        "capability": "cover-letter-generator"
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "prose",
+            "source": "answer",
+            "emphasis": "normal",
+            "span": 7
+          },
+          {
+            "type": "dataGrid",
+            "variant": "annotated ledger: each row one letter sentence with its sour",
+            "source": "worked-example",
+            "span": 5,
+            "collapse": "stack"
+          }
+        ]
+      },
+      {
+        "type": "steps",
+        "variant": "plain numbered walk at text size, numerals in the serif disp",
+        "source": "how-it-works"
+      },
+      {
+        "type": "prose",
+        "source": "limitations",
+        "emphasis": "quiet"
+      },
+      {
+        "type": "actions",
+        "variant": "one closing action in the tool's own verb, linking to the to",
+        "source": "closing"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/pricing/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "cards",
+          "variant": "four tier cards side by side: Free, Pro monthly, Pro yearly,",
+          "source": "plans",
+          "collapse": "stack"
+        },
+        {
+          "type": "table",
+          "variant": "grouped comparison rows, the recommended column tinted, scro",
+          "source": "comparison",
+          "collapse": "scroll",
+          "mobilePresentation": "cards"
+        },
+        {
+          "type": "faq",
+          "source": "faq"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "form",
+          "variant": "the site's message form first, its status line under the but",
+          "span": 7,
+          "collapse": "stack",
+          "capability": "contact-message",
+          "children": [
+            {
+              "type": "input",
+              "label": "Your email",
+              "name": "email",
+              "required": true,
+              "inputType": "email"
+            },
+            {
+              "type": "textarea",
+              "label": "Your message",
+              "name": "message",
+              "required": true
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "source": "what-to-write",
+          "span": 5,
+          "collapse": "stack"
+        },
+        {
+          "type": "prose",
+          "source": "not-handled",
+          "emphasis": "quiet",
+          "span": 5,
+          "collapse": "stack"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav",
+          "label": "site header"
+        },
+        {
+          "type": "tool",
+          "variant": "hero-tool: one compact h1 line reading as the tool's title s",
+          "source": "tool",
+          "span": 12,
+          "capability": "cover-letter-generator"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "prose",
+              "source": "answer",
+              "emphasis": "normal",
+              "span": 7
+            },
+            {
+              "type": "dataGrid",
+              "variant": "annotated ledger: each row one letter sentence with its sour",
+              "source": "worked-example",
+              "span": 5,
+              "collapse": "stack"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "variant": "plain numbered walk at text size, numerals in the serif disp",
+          "source": "how-it-works"
+        },
+        {
+          "type": "prose",
+          "source": "limitations",
+          "emphasis": "quiet"
+        },
+        {
+          "type": "actions",
+          "variant": "one closing action in the tool's own verb, linking to the to",
+          "source": "closing"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [
+  {
+    "id": "contact-message",
+    "title": "Send a message",
+    "summary": "The site's contact form surface; the visitor's note reaches the site owner through the platform's data-shipsite-contact machinery.",
+    "operation": "text-transform",
+    "params": {
+      "pipeline": [
+        "collapse-whitespace"
+      ],
+      "sourceInput": "message"
+    },
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "The message and return address go to the site owner only.",
+    "inputs": [
+      {
+        "id": "message",
+        "kind": "text",
+        "label": "Your message",
+        "required": true
+      },
+      {
+        "id": "email",
+        "kind": "text",
+        "label": "Your email",
+        "required": true
+      }
+    ],
+    "outputs": [
+      {
+        "kind": "text",
+        "label": "Sent confirmation"
+      }
+    ],
+    "states": {
+      "idle": "Empty form with a status line",
+      "working": "Sending",
+      "success": "Confirmation that the message was sent",
+      "error": "What to fix or retry",
+      "empty": "No result yet"
+    },
+    "validation": [
+      {
+        "id": "email-format",
+        "rule": "email",
+        "message": "Enter an email address so we can reply"
+      }
+    ],
+    "limits": {
+      "maxInputBytes": 20000,
+      "notes": "One message at a time"
+    },
+    "telemetry": [
+      "use-answer"
+    ]
+  }
+],
+  "toolSpecs": [
+  {
+    "id": "cover-letter-generator",
+    "title": "AI Cover Letter Generator",
+    "jtbd": "Generate a complete editable English cover letter from the visitor's pasted resume facts and job description, and map every draft sentence to the resume fact it came from.",
+    "inputs": [
+      {
+        "id": "resume",
+        "kind": "text",
+        "label": "Your resume or its key points",
+        "placeholder": "Paste your resume text or bullet points",
+        "required": true,
+        "multiline": true,
+        "typical": {
+          "kind": "text",
+          "profile": "a one-page resume or 10-30 bullet points, up to 20000 characters"
+        }
+      },
+      {
+        "id": "job",
+        "kind": "text",
+        "label": "The job description",
+        "placeholder": "Paste the job ad",
+        "required": true,
+        "multiline": true,
+        "typical": {
+          "kind": "text",
+          "profile": "one job ad, 500-4000 characters"
+        }
+      }
+    ],
+    "output": {
+      "label": "Your cover letter",
+      "description": "A complete editable letter in a text area plus a sentence-by-sentence map tying each sentence to the resume fact it came from, each map line marked with a highlighter-amber tick"
+    },
+    "acceptance": [
+      {
+        "id": "tailored",
+        "given": {
+          "resume": "Priya Shah\n5 years quality control at Alpine Foods\nLed ISO 27001 audit, cut defect rate 31%",
+          "job": "Northwind Logistics is hiring a Quality Assurance Specialist. You will run supplier audits and own the defect dashboard."
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Northwind Logistics"
+          },
+          {
+            "kind": "contains",
+            "value": "Priya"
+          },
+          {
+            "kind": "contains",
+            "value": "ISO 27001"
+          },
+          {
+            "kind": "not-contains",
+            "value": "Glacier"
+          },
+          {
+            "kind": "contains",
+            "value": "resume"
+          }
+        ]
+      },
+      {
+        "id": "mapping-visible",
+        "given": {
+          "resume": "Sam Ortiz\nBarista at Copper Kettle, 3 years\nTrained 6 new hires",
+          "job": "Cedar Roasters seeks a Cafe Team Lead."
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Cedar Roasters"
+          },
+          {
+            "kind": "contains",
+            "value": "Sam"
+          },
+          {
+            "kind": "contains",
+            "value": "Trained"
+          }
+        ]
+      },
+      {
+        "id": "short-facts",
+        "given": {
+          "resume": "Dana Lee\n2 years bookkeeping at Marlow & Co.",
+          "job": "Harbor Finance wants a part-time Bookkeeper."
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Harbor Finance"
+          },
+          {
+            "kind": "contains",
+            "value": "Dana"
+          },
+          {
+            "kind": "contains",
+            "value": "bookkeeping"
+          }
+        ]
+      },
+      {
+        "id": "error-empty",
+        "given": {
+          "resume": "",
+          "job": ""
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Paste"
+          }
+        ],
+        "expectedState": "error"
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "The free lane runs an open on-device model in the visitor's browser (WebLLM); the resume and job description never leave the device. The paid cloud lane sends input to the site's server and sits outsi"
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Generate a complete editable English cover letter from the visitor's pasted resume facts and job description, and map every draft sentence to the resume fact it came from."],"requiresAuth":true,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in","live_payment_keys"],"reviewPricing":true},
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": null,
+  "assetPlan": [
+  {
+    "path": "/images/entities/where-it-runs.svg",
+    "subject": "Where it runs",
+    "purpose": "",
+    "alt": "Where it runs",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Where it runs",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/wait-per-letter.svg",
+    "subject": "Wait per letter",
+    "purpose": "",
+    "alt": "Wait per letter",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Wait per letter",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/cloud-letters.svg",
+    "subject": "Cloud letters",
+    "purpose": "",
+    "alt": "Cloud letters",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Cloud letters",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/letters-saved-per-job-posting.svg",
+    "subject": "Letters saved per job posting",
+    "purpose": "",
+    "alt": "Letters saved per job posting",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Letters saved per job posting",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/suits.svg",
+    "subject": "Suits",
+    "purpose": "",
+    "alt": "Suits",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Suits",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/resume-facts-and-job-description-you-paste.svg",
+    "subject": "Resume facts and job description you paste",
+    "purpose": "",
+    "alt": "Resume facts and job description you paste",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Resume facts and job description you paste",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/account-email.svg",
+    "subject": "Account email",
+    "purpose": "",
+    "alt": "Account email",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Account email",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/payment-details.svg",
+    "subject": "Payment details",
+    "purpose": "",
+    "alt": "Payment details",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Payment details",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#f1f3ea;--surface:#fbfcf9;--text:#20261e;--accent:#8f6400;--accent-ink:#fbfcf9;--secondary:#33502e;--line:#d6dcc9;--radius:12px;--radius-inner:8px;font-family:'Public Sans',system-ui,sans-serif;color-scheme:light}h1,h2,h3,.ss-display{font-family:'Source Serif 4',Georgia,serif;font-weight:600;letter-spacing:-0.01em}.ss-primary{background:var(--accent);color:var(--accent-ink)}.ss-primary:not(:disabled):hover{background:#7a5300}.ss-primary:disabled{background:#cbb887;color:#5c5236;cursor:not-allowed}.ss-primary:focus-visible,a:focus-visible{outline:3px solid var(--secondary);outline-offset:2px}a{color:var(--secondary)}.highlight-band{background:#f3e3ad;color:#4a3a00}.ss-tool{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius)}textarea,input,select{border:1px solid var(--line);border-radius:var(--radius-inner)}textarea:focus,input:focus,select:focus{border-color:var(--secondary);outline:3px solid #f3e3ad;outline-offset:1px}@media(prefers-reduced-motion:reduce){*{transition-duration:0.01ms!important;animation-duration:0.01ms!important}}",
+  "qualityData": {"cloudUploads":true,"retentionDays":0,"donation":false,"uploadNotice":{"notice":"Uploaded files are used for this job only and deleted when it finishes.","optOut":""}},
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "contact-message",
+    "cover-letter-generator"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;700&display=swap"],
+  "ogImage": null,
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Product",
+    "links": [
+      {
+        "label": "Cover letter generator",
+        "href": "/"
+      },
+      {
+        "label": "Pricing",
+        "href": "/pricing/"
+      }
+    ]
+  },
+  {
+    "title": "Trust",
+    "links": [
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      },
+      {
+        "label": "Privacy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookies",
+        "href": "/cookies/"
+      },
+      {
+        "label": "Refund policy",
+        "href": "/refund/"
+      }
+    ]
+  }
+],
+  "footerNote": "AI Cover Letter is an independent tool and is not affiliated with Kickresume, Rezi or any employer named in a job ad. Free letters are generated on your own device; nothing you paste is uploaded."
+}

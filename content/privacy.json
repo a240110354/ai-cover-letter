@@ -1,0 +1,70 @@
+{
+  "title": "Privacy Policy – AI Cover Letter",
+  "description": "What AI Cover Letter collects, where your resume and job description go on each path, how long anything is kept, and how to have it deleted.",
+  "h1": "Privacy policy",
+  "heroText": "This policy covers the free on-device generator, the paid cloud plans and checkout. In short: the free path never uploads your resume; paid cloud generation sends your input to the server for that one request; payment details stay with the payment provider.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "data-we-handle",
+      "title": "What we handle, and where it goes",
+      "body": "Three categories, each with its purpose and its keeper.",
+      "table": {
+        "caption": "Data categories",
+        "columns": [
+          "Category",
+          "Purpose",
+          "Kept by",
+          "How long"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Resume facts and job description you paste",
+              "To write the letter you asked for",
+              "Your own browser on the free path; the site's server, via its cloud model, on paid generation",
+              "Only for the request; not kept afterwards unless you save a letter on a paid plan"
+            ],
+            "status": "working",
+            "observedAt": "2026-05-28"
+          },
+          {
+            "cells": [
+              "Account email",
+              "Sign-in, purchases, receipts and notices",
+              "The site's sign-in provider",
+              "While your account is open, then deleted on request"
+            ],
+            "status": "working",
+            "observedAt": "2026-05-28"
+          },
+          {
+            "cells": [
+              "Payment details",
+              "To take payment",
+              "The hosted payment provider, never this site",
+              "As the payment provider requires"
+            ],
+            "status": "working",
+            "observedAt": "2026-05-28"
+          }
+        ],
+        "lastCheckedAt": "2026-05-28"
+      }
+    },
+    {
+      "id": "rights",
+      "title": "Your rights and how to use them",
+      "body": "You may ask what we hold about you, have it corrected, or have it deleted. Write through the [contact form](/contact/) with the email address on the account, and we will respond within a few business days. Legal basis for everything above is contract performance: we process it to do the job you asked for. Questions first? The [terms](/terms/) explain the service this policy covers."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Privacy Policy – AI Cover Letter",
+    "publisher": {
+      "@type": "Organization",
+      "name": "AI Cover Letter"
+    }
+  }
+}
