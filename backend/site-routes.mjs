@@ -371,6 +371,52 @@ export async function handleSiteRoutes(request, env, ctx = null) {
       return await grantWebhookEvent(env, event);
     }
 
+    // --- analytics events (the measurement kit) --------------------------------
+    // The kit posts one event at a time: {name, path, props, sid}. Aggregate
+    // rows (no sid) keep no per-visit identifiers. A malformed event is
+    // accepted quietly; only a working insert is worth a stored row.
+    if (pathname === "/api/_site/events" && method === "POST") {
+      let body;
+      try {
+        body = await request.json();
+      } catch {
+        return json(env, { ok: true, received: true, note: "unreadable_body" });
+      }
+      const name = typeof body?.name === "string" ? body.name.slice(0, 80) : "";
+      if (!name) return json(env, { ok: true, received: true, note: "no_event_name" });
+      const path = typeof body?.path === "string" && body.path.length <= 200 ? body.path : "/";
+      const sid =
+        typeof body?.sid === "string" && /^[0-9a-f]{8,64}$/.test(body.sid) ? body.sid : "";
+      const raw = body?.props;
+      const props = {};
+      if (raw && typeof raw === "object" && !Array.isArray(raw)) {
+        for (const [key, value] of Object.entries(raw).slice(0, 60)) {
+          if (!/^[A-Za-z0-9_.-]{1,64}$/.test(key)) continue;
+          if (value === null || value === undefined) continue;
+          if (typeof value === "string") props[key] = value.slice(0, 300);
+          else if (typeof value === "number" && Number.isFinite(value)) props[key] = value;
+          else if (typeof value === "boolean") props[key] = value;
+        }
+      }
+      if (!sid) {
+        // Aggregate mode: no per-visit identifier or checkout reference survives.
+        for (const key of ["attempt_id", "ref", "order_id", "checkout_id", "session_id"]) delete props[key];
+      }
+      if (env.DB) {
+        try {
+          const id = "evt_" + crypto.randomUUID().replace(/-/g, "").slice(0, 24);
+          await env.DB
+            .prepare("INSERT INTO shipsite_events (id, name, path, props, occurred_at, sid) VALUES (?1, ?2, ?3, ?4, ?5, ?6)")
+            .bind(id, name, path, JSON.stringify(props), new Date().toISOString(), sid)
+            .run();
+          return json(env, { ok: true, received: true });
+        } catch {
+          return json(env, { ok: true, received: true, note: "event_not_persisted" });
+        }
+      }
+      return json(env, { ok: true, received: true, note: "storage_not_configured" });
+    }
+
     // --- contact --------------------------------------------------------------
     if (pathname === "/api/_site/contact" && method === "POST") {
       if (!env.DB) return storageUnavailable(env);

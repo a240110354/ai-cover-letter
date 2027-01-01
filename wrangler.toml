@@ -64,3 +64,12 @@ binding = "CF_VERSION_METADATA"
 NEXT_PUBLIC_SITE_URL = "https://prj-76b4477e-30e-ai-cover-letter.shipsite-preview.dev"
 SHIPSITE_PROJECT_ID = "prj_76b4477e-30e"
 SHIPSITE_ENVIRONMENT = "production"
+
+# D1: the site's own databases. The remote database is pending (the owner's
+# account is at its D1 quota); until it exists, storage routes answer 503
+# storage_unavailable and this id only keys the isolated local test database.
+[[d1_databases]]
+binding = "DB"
+database_name = "ai-cover-letter-db"
+database_id = "3e1a7c52-9b4d-4f08-a6d1-21c0b47e5a90"
+migrations_dir = "migrations"
