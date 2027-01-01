@@ -198,8 +198,9 @@ export function CoverLetterTool({ strings }: { strings: UiStrings }) {
     }
   }
 
-  const ready = Boolean(resume.trim() && job.trim());
-
+  // The primary action is always pressable: with inputs missing it names them
+  // and puts the caret in the first empty box (the error path), rather than
+  // sitting disabled.
   return (
     <div
       className="cl-tool"
@@ -268,7 +269,6 @@ export function CoverLetterTool({ strings }: { strings: UiStrings }) {
             type="submit"
             className="ss-primary primary"
             data-jtbd-action="generate_letter"
-            aria-disabled={!ready || state === "working"}
           >
             {strings.writeAction}
           </button>

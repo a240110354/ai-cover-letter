@@ -47,7 +47,7 @@ export function PricingPage({ route, content, config }: NativeRouteProps) {
       <SkipLink />
       <SiteHeader config={config} currentPath={route.path} />
       <main id="main">
-        <div className="ss-container cl-page-head">
+        <div className="cl-page-head">
           <h1>{content.h1 ?? content.title}</h1>
           {content.heroText ? <p className="cl-lede">{renderInline(content.heroText)}</p> : null}
         </div>
