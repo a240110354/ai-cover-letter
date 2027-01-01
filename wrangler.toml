@@ -43,6 +43,7 @@ binding = "CF_VERSION_METADATA"
 NEXT_PUBLIC_SITE_URL = "https://prj-76b4477e-30e-ai-cover-letter.shipsite-preview.dev"
 SHIPSITE_PROJECT_ID = "prj_76b4477e-30e"
 SHIPSITE_ENVIRONMENT = "preview"
+WAFFO_STORE_ID = "STO_4VcBVziEnpu8VgvfwW0q7E"
 
 [env.production]
 name = "ai-cover-letter"
@@ -64,11 +65,30 @@ binding = "CF_VERSION_METADATA"
 NEXT_PUBLIC_SITE_URL = "https://prj-76b4477e-30e-ai-cover-letter.shipsite-preview.dev"
 SHIPSITE_PROJECT_ID = "prj_76b4477e-30e"
 SHIPSITE_ENVIRONMENT = "production"
+WAFFO_STORE_ID = "STO_4VcBVziEnpu8VgvfwW0q7E"
 
 # D1: the site's own databases. The remote database is pending (the owner's
 # account is at its D1 quota); until it exists, storage routes answer 503
 # storage_unavailable and this id only keys the isolated local test database.
 [[d1_databases]]
+binding = "DB"
+database_name = "ai-cover-letter-db"
+database_id = "3e1a7c52-9b4d-4f08-a6d1-21c0b47e5a90"
+migrations_dir = "migrations"
+
+# wrangler 4 does not inherit top-level d1_databases into environments: each
+# deployed environment needs its own block or its Worker runs with env.DB
+# undefined (measured 2027-01-01: migrations apply and dev under --env preview
+# failed with "Couldn't find a D1 DB with the name or binding 'DB'"). The
+# remote database is still pending the owner's D1 quota; storage routes answer
+# 503 storage_unavailable until it exists and migrations are applied.
+[env.preview.d1_databases]
+binding = "DB"
+database_name = "ai-cover-letter-db"
+database_id = "3e1a7c52-9b4d-4f08-a6d1-21c0b47e5a90"
+migrations_dir = "migrations"
+
+[env.production.d1_databases]
 binding = "DB"
 database_name = "ai-cover-letter-db"
 database_id = "3e1a7c52-9b4d-4f08-a6d1-21c0b47e5a90"

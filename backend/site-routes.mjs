@@ -384,6 +384,18 @@ export async function handleSiteRoutes(request, env, ctx = null) {
       }
       const name = typeof body?.name === "string" ? body.name.slice(0, 80) : "";
       if (!name) return json(env, { ok: true, received: true, note: "no_event_name" });
+      // Server-only events (owner-accounts.md): the Worker records payment and
+      // trial-task events itself; a browser claim of them is refused with 400
+      // and stores nothing — a payment the page reported is no payment.
+      const reserved =
+        name === "checkout_started" ||
+        name === "purchase" ||
+        name === "refund" ||
+        name === "trial_task" ||
+        name.startsWith("evs_");
+      if (reserved) {
+        return json(env, { error: "reserved_event_name", detail: "This event is recorded by the server only." }, 400);
+      }
       const path = typeof body?.path === "string" && body.path.length <= 200 ? body.path : "/";
       const sid =
         typeof body?.sid === "string" && /^[0-9a-f]{8,64}$/.test(body.sid) ? body.sid : "";
