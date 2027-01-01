@@ -502,7 +502,7 @@ export async function handleSiteRoutes(request, env, ctx = null) {
         return json(env, { error: "too_large", detail: "Keep each field under 20000 characters." }, 400);
       }
       const base = env.LLM_BASE_URL || "https://generativelanguage.googleapis.com/v1beta/openai";
-      const model = env.LLM_MODEL || "gemini-2.0-flash";
+      const model = env.LLM_MODEL || "gemini-helium";
       const modelResponse = await fetch(`${base.replace(/\/$/, "")}/chat/completions`, {
         method: "POST",
         headers: { Authorization: `Bearer ${env.LLM_API_KEY}`, "Content-Type": "application/json" },
